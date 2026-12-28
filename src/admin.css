@@ -1,0 +1,23 @@
+.admin-wrap { min-height: 75vh; padding: 50px 6%; background: #fffaf2; }
+.admin-login { max-width: 420px; margin: 20px auto; padding: 30px; background: #fff; border: 1px solid var(--border); border-radius: 14px; display: flex; flex-direction: column; gap: 16px; }
+.admin-login h1, .admin-top h1 { margin: 0; color: var(--maroon-dark); font-family: 'Playfair Display', serif; }
+.admin-login label { display: flex; flex-direction: column; gap: 8px; color: var(--maroon-dark); font-size: 13px; font-weight: 700; }
+.admin-login input { min-height: 46px; padding: 11px 12px; border: 1px solid #dfd1c1; border-radius: 7px; background: #fffdf9; font-size: 14px; }
+.admin-error { padding: 10px 14px; border-radius: 8px; background: #fdecea; color: #8a2b21; font-size: 13px; }
+.admin-top { display: flex; justify-content: space-between; align-items: flex-end; gap: 16px; flex-wrap: wrap; max-width: 1150px; margin: 0 auto 24px; }
+.admin-top small { color: var(--muted); }
+.admin-top-actions { display: flex; gap: 10px; }
+.admin-tabs { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; max-width: 1150px; margin: 0 auto 18px; }
+.admin-tab { padding: 10px 16px; border: 1px solid #dfd1c1; border-radius: 30px; background: #fff; color: var(--maroon-dark); font-size: 13px; font-weight: 700; }
+.admin-tab.active { background: var(--maroon); border-color: var(--maroon); color: #fff; }
+.admin-export { margin-left: auto; }
+.admin-empty { max-width: 1150px; margin: 30px auto; text-align: center; color: var(--muted); }
+.admin-table-scroll { max-width: 1150px; margin: 0 auto; overflow-x: auto; background: #fff; border: 1px solid var(--border); border-radius: 12px; }
+.admin-table { width: 100%; border-collapse: collapse; font-size: 13px; }
+.admin-table th, .admin-table td { padding: 13px 14px; border-bottom: 1px solid var(--border); text-align: left; white-space: nowrap; }
+.admin-table th { background: #fbf3e6; color: var(--maroon-dark); font-size: 12px; }
+.admin-actions { display: flex; gap: 8px; }
+.admin-approve, .admin-reject { padding: 7px 12px; border: 0; border-radius: 6px; color: #fff; font-size: 12px; font-weight: 700; }
+.admin-approve { background: #2e7d4f; }
+.admin-reject { background: #a8382c; }
+.admin-approve:disabled, .admin-reject:disabled { opacity: 0.5; cursor: wait; }
